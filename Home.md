@@ -1,0 +1,1 @@
+These wiki pages go into detail about specific implementations of the hardware components used in this project.
